@@ -4,7 +4,7 @@ from typing import Optional
 
 app = FastAPI()
 
-store: dict = {}
+store: dict[int, dict] = {}
 next_id: int = 1
 
 
